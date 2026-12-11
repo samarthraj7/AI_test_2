@@ -9,32 +9,63 @@
 <body>
   <header>
     <h1>School Management System</h1>
+    <nav id="main-nav" aria-label="Main">
+      <a href="#students">Students</a>
+      <a href="#classrooms">Classrooms</a>
+    </nav>
   </header>
   <main>
-    <section>
-      <h2>Add Student</h2>
-      <form id="student-form">
-        <label for="student-name">Name</label>
-        <input id="student-name" name="name" type="text" required>
-        <label for="student-grade">Grade</label>
-        <input id="student-grade" name="grade" type="number" min="1" max="12" required>
-        <label for="student-email">Email</label>
-        <input id="student-email" name="email" type="email">
-        <button type="submit">Add</button>
-      </form>
-    </section>
-    <section>
-      <h2>Students</h2>
-      <label for="student-search">Search</label>
-      <input id="student-search" type="search" placeholder="Filter by name">
-      <table>
-        <thead>
-          <tr><th>Name</th><th>Grade</th><th>Email</th><th></th></tr>
-        </thead>
-        <tbody id="student-list"></tbody>
-      </table>
-      <p id="student-count"></p>
-    </section>
+    <div id="students" class="view">
+      <section>
+        <h2>Add Student</h2>
+        <form id="student-form">
+          <label for="student-name">Name</label>
+          <input id="student-name" name="name" type="text" required>
+          <label for="student-grade">Grade</label>
+          <input id="student-grade" name="grade" type="number" min="1" max="12" required>
+          <label for="student-email">Email</label>
+          <input id="student-email" name="email" type="email">
+          <label for="student-classroom">Classroom</label>
+          <select id="student-classroom" name="classroom"></select>
+          <button type="submit">Add</button>
+        </form>
+      </section>
+      <section>
+        <h2>Students</h2>
+        <label for="student-search">Search</label>
+        <input id="student-search" type="search" placeholder="Filter by name">
+        <label for="classroom-filter">Classroom</label>
+        <select id="classroom-filter"></select>
+        <table>
+          <thead>
+            <tr><th>Name</th><th>Grade</th><th>Email</th><th>Classroom</th><th></th></tr>
+          </thead>
+          <tbody id="student-list"></tbody>
+        </table>
+        <p id="student-count"></p>
+      </section>
+    </div>
+    <div id="classrooms" class="view" hidden>
+      <section>
+        <h2>Add Classroom</h2>
+        <form id="classroom-form">
+          <label for="classroom-name">Name</label>
+          <input id="classroom-name" name="name" type="text" required>
+          <label for="classroom-teacher">Teacher</label>
+          <input id="classroom-teacher" name="teacher" type="text">
+          <button type="submit">Add</button>
+        </form>
+      </section>
+      <section>
+        <h2>Classrooms</h2>
+        <table>
+          <thead>
+            <tr><th>Name</th><th>Teacher</th><th>Students</th><th></th></tr>
+          </thead>
+          <tbody id="classroom-list"></tbody>
+        </table>
+      </section>
+    </div>
   </main>
   <script src="script.js"></script>
 </body>

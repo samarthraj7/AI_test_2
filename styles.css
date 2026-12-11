@@ -5,6 +5,28 @@ body {
   padding: 1rem;
 }
 
+nav {
+  display: flex;
+  gap: 1rem;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 0.5rem;
+}
+
+nav a {
+  text-decoration: none;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+}
+
+nav a[aria-current="page"] {
+  background: #e8f0fe;
+  font-weight: bold;
+}
+
+[hidden] {
+  display: none !important;
+}
+
 form {
   display: grid;
   grid-template-columns: max-content 1fr;
