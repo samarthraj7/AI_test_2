@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>School Management System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>School Management System</h1>
+  </header>
+  <main>
+    <section>
+      <h2>Add Student</h2>
+      <form id="student-form">
+        <label for="student-name">Name</label>
+        <input id="student-name" name="name" type="text" required>
+        <label for="student-grade">Grade</label>
+        <input id="student-grade" name="grade" type="number" min="1" max="12" required>
+        <label for="student-email">Email</label>
+        <input id="student-email" name="email" type="email">
+        <button type="submit">Add</button>
+      </form>
+    </section>
+    <section>
+      <h2>Students</h2>
+      <label for="student-search">Search</label>
+      <input id="student-search" type="search" placeholder="Filter by name">
+      <table>
+        <thead>
+          <tr><th>Name</th><th>Grade</th><th>Email</th><th></th></tr>
+        </thead>
+        <tbody id="student-list"></tbody>
+      </table>
+      <p id="student-count"></p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
